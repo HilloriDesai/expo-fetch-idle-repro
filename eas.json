@@ -1,0 +1,8 @@
+{
+  "build": {
+    "simulator-release": {
+      "distribution": "internal",
+      "ios": { "simulator": true, "buildConfiguration": "Release" }
+    }
+  }
+}
